@@ -38,7 +38,7 @@ export default {
     headers.set('X-Forwarded-For', clientIP);
     headers.delete('CF-Connecting-IP');
 
-    const clientAE = request.headers.get('accept-encoding') || '';
+    const clientAE = request.cf?.clientAcceptEncoding ?? request.headers.get('accept-encoding') ?? '';
 
     if (request.cf) {
       headers.set('X-Real-Country', request.cf.country || '');

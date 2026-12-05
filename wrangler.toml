@@ -2,6 +2,5 @@ name = "cf-legacy-proxy"
 main = "cf-legacy-proxy.js"
 compatibility_date = "2024-05-02"
 
-# 配置你需要反代的源站域名
-[vars]
-TARGET_DOMAIN = "example.com"
+# TARGET_DOMAIN 在 Cloudflare 控制台的 Variables and Secrets 里配置，部署时保留
+keep_vars = true
